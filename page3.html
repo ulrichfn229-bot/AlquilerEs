@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AlquilerEs</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .payment-page {
+        background-color: #fff;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        width: 100%;
+        max-width: 450px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 25px;
+    }
+
+    .account-info, .payment-details {
+        background-color: #f9f9f9;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        border: 1px solid #ddd;
+    }
+
+    .account-info p, .payment-details p {
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    .total {
+        font-weight: bold;
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    .btn-confirm {
+        width: 100%;
+        padding: 12px;
+        background-color: #25D366; /* couleur WhatsApp */
+        border: none;
+        color: white;
+        font-size: 16px;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        text-decoration: none;
+        display: inline-block;
+        text-align: center;
+    }
+
+    .btn-confirm:hover {
+        background-color: #1ebe5d;
+    }
+   a { display: inline-block; margin-top: 20px; padding: 10px 14px; background: #2b87f0; color: white; text-decoration: none; border-radius: 6px; }
+</style>
+</head>
+<body>
+<a href="index.html">Inicio</a>
+<div class="payment-page">
+    <h2>Pago de tu alquiler</h2>
+
+    <div class="account-info">
+        <h3>Cuenta bancaria para el pago:</h3>
+        <p><strong>Número de cuenta:</strong> ES91 2080 0100 0330 4354 0752</p>
+        <p><strong>Nombre del beneficiario:</strong> Llergo</p>
+        <p><strong>Banco:</strong> B100</p>
+    </div>
+
+    <div class="payment-details">
+        <h3>Detalles del pago:</h3>
+        <p>Alquiler: 700 €</p>
+        <p>Electricidad: 200 €</p>
+        <p class="total">Total a pagar: 900 €</p>
+    </div>
+
+    <!-- Lien vers WhatsApp -->
+    <a href="https://wa.me/+34602564668" target="_blank" class="btn-confirm">
+        Contactar con Jose Antonio Sanchez para realizar el pago
+    </a>
+</div>
+
+</body>
+</html>

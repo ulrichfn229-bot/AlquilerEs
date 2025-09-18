@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlquilerEs</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 90px; max-width: 500px; margin: auto; }
+    label { display: block; margin-top: 12px; }
+    input { width: 100%; padding: 8px; margin-top: 5px; }
+    a { display: inline-block; margin-top: 20px; padding: 10px 14px; background: #2b87f0; color: white; text-decoration: none; border-radius: 6px; }
+  
+         body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+
+
+ </style>
+</head>
+<body>
+  <h1>Formulario de acceso</h1>
+
+     <nav aria-label="Main navigation">
+        <a href="index.html">Inicio</a>
+        <a href="Page1.html">Identificarte</a>
+      </nav>
+
+  <label for="fullname">Nombre completo:</label>
+  <input type="text" id="fullname" name="fullname" required>
+
+  <label for="dni">Número DNI:</label>
+  <input type="text" id="dni" name="dni" required>
+
+  <label for="residence">Residencia:</label>
+  <input type="text" id="residence" name="residence" required>
+
+  <!-- enlace "Acceder" -->
+  <a href="#" onclick="verificarDNI()">Acceder</a>
+
+  <script>
+    function verificarDNI() {
+      const dni = document.getElementById("dni").value.trim();
+
+      // clave permitida
+      const clave = "00381175L";
+
+      if (dni === clave) {
+        // autorizado → redirigir a la página 2
+        window.location.href = "Page2.html";
+      } else {
+        alert("Acceso denegado: Número DNI incorrecto.");
+      }
+    }
+  </script>
+  
+</body>
+</html>

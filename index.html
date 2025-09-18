@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlquilerEs</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: url("Images/photo\ de\ couverture.jpg") no-repeat center center/cover;
+    }
+
+    /* Menú */
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    header nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    header nav a:hover {
+      color: #ffd700;
+    }
+
+    /* Sección principal */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    main h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    main p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    /* Párrafo adicional */
+    .extra {
+      margin-top: 20px;
+      font-size: 1.1rem;
+      max-width: 900px;
+    }
+
+    /* Enlace inferior */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    footer a {
+      color: #ffd700;
+      text-decoration: none;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menú -->
+  <header>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="Page1.html">Identificarte</a>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+    <h1>Bienvenido a AlquilerEs</h1>
+    <p>
+      Bienvenido a AlquilerEs, tu plataforma segura para pagar tu alquiler con total confianza, seguir tus transacciones y acceder a información confiable sobre tus derechos y obligaciones en materia de vivienda. Simplifica tus gestiones y ahorra tiempo con nuestra interfaz fácil de usar.
+    </p>
+
+    <p class="extra">
+      AlquilerEs te acompaña en tus gestiones relacionadas con la vivienda y el alquiler, 
+      proporcionándote recursos fiables y accesibles.
+    </p>
+  </main>
+
+  <!-- Enlace inferior -->
+  <footer>
+    <a href="Page1.html">Identificarte</a>
+  </footer>
+
+</body>
+</html>
